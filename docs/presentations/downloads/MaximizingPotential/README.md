@@ -9,4 +9,4 @@ We’ll dive into techniques for empowering Deputy CISOs as trusted advisors, ex
 This presentation was originally developed for and delivered at the 2025 SANS Leadership Summit. Following the summit, it was revised and retitled based on feedback to improve clarity and visual presentation.
 
 ## Downloadable resources
-<a href="MaximizingPotential.pptx">Download Presentation</a>
+[Download Presentation](./MaximizingPotential.pptx?raw=true)
