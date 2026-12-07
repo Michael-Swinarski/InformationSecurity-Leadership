@@ -5,4 +5,4 @@ Business Email Compromise (BEC) is fundamentally redefining third party risk in 
 This presentation was originally developed for and delivered at the inaugural Portland Cybersecurity Summit, hosted by the Official Cybersecurity Summit in August 2024.
 
 ## Downloadable resources
-[Download Presentation](./TPRM-BEC.pptx?raw=true)
+[Download Presentation](./BEC-TPRM.pptx?raw=true)
